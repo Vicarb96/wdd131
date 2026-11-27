@@ -15,11 +15,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 </head>
 
-<header>
-    <h1>Product Review</h1>
-</header>
-
 <body> 
+
+    <header>
+        <h1>Product Review</h1>
+    </header>
+
     <main>
         <form method="get" action="review.html" class="wfl">
             <fieldset>
@@ -60,13 +61,13 @@
                 </div>
                 
                 <div class="form-field">
-                    <label for="reviewText">Written Review<span class="optional">(Optional)</span> 
+                    <label for="reviewText">Written Review<span class="optional">(Optional)</span></label> 
                     <textarea id="reviewText" name="reviewText"></textarea>
                 </div>
 
                 <div class="form-field">
                     <label for="userName">Your Name <span class="optional">(Optional)</span></label>
-                    <input type="text" id="userName" name="userName"></label>
+                    <input type="text" id="userName" name="userName">
                 </div>
             </fieldset>
 
@@ -74,9 +75,11 @@
 
         </form>
     </main>
-</body>
-    <footer>
+    
+        <footer>
         <p>&copy; <span id="currentyear"></span>🌲 Victor Carbajal 🌲 Honduras</p>
         <p id="lastModified"></p>
     </footer>
+
+</body>
 </html>
