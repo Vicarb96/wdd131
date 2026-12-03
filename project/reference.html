@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bilingual English-Spanish medical interpreter quick reference and terminology study tool covering cardiology, pediatrics, emergency, and OBGYN.">
+  <meta name="author" content="Victor Carbajal">
+  <title>MediTerm QuickRef</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/reference.css">
+
+  <script src="scripts/index.js" defer></script>
+
+</head>
+<body>
+  <header>
+    <div class="header-container">
+        <span class="site-title">MedInterpret Reference</span>
+        <button id="menu-button" aria-label="Navigation menu">&#9776;</button>
+    </div>
+    <nav id="primary-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+            <li><a href="practice.html">Practice</a></li>
+            <li><a href="reference.html">Reference</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>References &amp; Study Sources</h1>
+    <p class="intro-text">Key resources and standards supporting the medical terminology, clinical scenarios, and interpreting best practices used across this site.</p>
+
+    <section class="references-section" aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Terminology &amp; Interpreting Sources</h2>
+        <div class="references-grid">
+            <article class="reference-card">
+                <span class="ref-tag">Terminology</span>
+                <h3>MedlinePlus (NIH) — Health Topics &amp; Spanish</h3>
+                <p>Patient-friendly definitions and bilingual health information helpful for explaining clinical concepts clearly.</p>                    <a href="https://medlineplus.gov/" target="_blank" rel="noopener noreferrer">Visit MedlinePlus</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="ref-tag">Standards</span>
+                <h3>National Council on Interpreting in Health Care (NCIHC)</h3>
+                <p>National standards of practice and ethical guidelines for medical and healthcare interpreters.</p>
+                <a href="https://www.ncihc.org/" target="_blank" rel="noopener noreferrer">Visit NCIHC</a>
+            </article>
+
+            <article class="reference-card">
+                <span class="ref-tag">Clinical Reference</span>
+                <h3>Mayo Clinic — Diseases &amp; Conditions</h3>
+                <p>Clear symptom descriptions and clinical context for reviewing specialty terms and patient questions.</p>
+                <a href="https://www.mayoclinic.org/diseases-conditions" target="_blank" rel="noopener noreferrer">Visit Mayo Clinic</a>
+            </article>
+        </div>
+    </section>
+</main>
+
+ <footer>
+        <p>&copy; <span id="currentyear"></span>🌲 Victor Carbajal 🌲 Honduras</p>
+        <p id="lastModified"></p>
+        <p><a href="reference.html">Reference</a></p>
+    </footer>
+</body>
+</html>

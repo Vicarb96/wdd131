@@ -1,0 +1,97 @@
+.hidden {
+    display: none;
+}
+
+.practice-control {
+    margin: 1.25rem 0 1.75rem;
+}
+
+.scenarios-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.scenario-card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--primary-color);
+    border-radius: 6px;
+    padding: 1.1rem 1.25rem;
+}
+
+.scenario-card h2 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.phrase-en, .phrase-es {
+    margin-bottom: 0.5rem;
+}
+
+.toggle-tip-btn {
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid var(--primary-color);
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.toggle-tip-btn:hover, 
+.toggle-tip-btn:focus-visible {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.interpreter-tip {
+    margin-top: 0.65rem;
+    margin-bottom: 0;
+    padding: 0.65rem 0.85rem;
+    background-color: var(--bg-color);
+    border-radius: 4px;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter-button {
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--primary-color);
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+.filter-button:hover,
+.filter-button:focus-visible,
+.filter-button.active {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.specialty-badge {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
+}
+
+@media screen and (min-width: 750px) {
+    .scenarios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

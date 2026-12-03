@@ -1,0 +1,65 @@
+.intro-text {
+    margin-bottom: 1.5rem;
+    max-width: 70ch;
+}
+
+.reference-section h2 {
+    margin-bottom: 1rem;
+    font-size: 1.35rem;
+}
+
+.reference-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+}
+
+.reference-card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--primary-color);
+    border-radius: 6px;
+    padding: 1.15rem 1.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ref-tag {
+    align-self: flex-start;
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+}
+
+.reference-card h3 {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.reference-card p {
+    margin: 0;
+    flex-grow: 1;
+}
+
+.reference-card a {
+    align-self: flex-start;
+    margin-top: 0.35rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.reference-card a:hover,
+.reference-card a:focus-visible {
+    color: var(--secondary-color);
+}
+
+@media screen and (min-windth: 750px) {
+    .reference-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }    
+}

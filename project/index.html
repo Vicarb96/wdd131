@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bilingual English-Spanish medical interpreter quick reference and terminology study tool covering cardiology, pediatrics, emergency, and OBGYN.">
+  <meta name="author" content="Victor Carbajal">
+  <title>MediTerm QuickRef</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/index.css">
+
+<script src="scripts/index.js" defer></script>
+
+</head>
+<body>
+  <header>
+    <div class="header-container">
+        <span class="site-title">MedInterpret Reference</span>
+        <button id="menu-button" aria-label="Navigation menu">&#9776;</button>
+    </div>
+    <nav id="primary-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+            <li><a href="practice.html">Practice</a></li>
+            <li><a href="reference.html">Reference</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Bilingual Medical Interpreter Quick Reference</h1>
+
+    <section class="intro">
+        <div class="intro-content">
+            <h2>Welcome to the MediTerm QuickRef</h2>
+            <p>This is a bilingual English-Spanish medical interpreter quick reference and terminology study tool. This resource is designed to assist medical interpreters in various specialties, including cardiology, pediatrics, emergency medicine, and obstetrics/gynecology (OBGYN).</p>
+            <p>Whether you're a seasoned interpreter or just starting your journey in the medical field, this tool provides essential terminology and phrases to enhance your interpreting skills and ensure effective communication between healthcare providers and patients.</p>
+        </div>
+        <figure class="intro-visual">
+            <img src="images/medicalinterpreter.jpg" alt="Medical interpreter symbol">
+        </figure>
+    </section>
+
+
+    <section id="term-submission" aria-label="submit-heading">
+        <h2 id="submit-heading"></h2>
+        <p>Add a new English-Spanish term to the glossary.</p>
+
+        <form id="term-form">
+            <div class="form-group">
+                <label for="english-term">English Term: *</label>
+                <input type="text" id="english-term" name="english" required placeholder="Enter English term">
+            </div>
+            <div class="form-group">
+                <label for="spanish-term">Spanish Term: *</label>
+                <input type="text" id="spanish-term" name="spanish" required placeholder="Enter Spanish term">
+            </div>
+            <div class="form-group">
+                <label for="specialty">Specialty: *</label>
+                <select id="specialty" name="specialty" required>
+                    <option value="" disabled selected>Select a specialty</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                    <option value="Emergency">Emergency</option>
+                    <option value="OBGYN">OBGYN</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="definition">Definition: (Optional)</label>
+                <textarea id="definition" name="definition" rows="4" placeholder="Enter definition"></textarea>
+            </div>
+            <button type="submit">Save Term</button>
+
+            <div id="form-feedback" role="status" aria-live="polite"></div>
+
+            <div id="saved-terms-section">
+                <h3>Saved Terms (<span id="saved-count">0</span>)</h3>
+                <div id="saved-terms-list"></div>
+            </div>
+        </form>
+    </section>
+
+    <section class="study-highlights" aria-label="Study modes">
+        <h2>Interpreting &amp; Study Focus</h2>
+        <div class="highlights-grip">
+            <figure class="highlight-card">
+                <img src="images/remoteinterpreter.jpg" alt="Remote medical interpreters are a good option" loading="lazy">
+                <figcaption>You can be a remote or in-office interpreter.</figcaption>
+            </figure>
+
+                <div class="highlights-grip">
+            <figure class="highlight-card">
+                <img src="images/medicalterms.jpg" alt="Medical terms" loading="lazy">
+                <figcaption>Learn and get used to medical terminology.</figcaption>
+            </figure>
+        
+                <div class="highlights-grip">
+            <figure class="highlight-card">
+                <img src="images/medicalscenarios.jpg" alt="Medical scenarios" loading="lazy">
+                <figcaption>Practice in different medical scenarios.</figcaption>
+            </figure>
+        </div>
+    </section>
+</main>
+
+  <footer>
+        <p>&copy; <span id="currentyear"></span>🌲 Victor Carbajal 🌲 Honduras</p>
+        <p id="lastModified"></p>
+        <p><a href="reference.html">Reference</a></p>
+    </footer>
+</body>
+</html>
