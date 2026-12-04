@@ -5,10 +5,8 @@
     --bg-color: #f4f7f9;
     --surface-color: #ffffff;
     --text-color: #1e293b;
-    --muted-text: #475569;
     --border-color: #cbd5e1;
     --heading-font: 'Roboto', sans-serif;
-    --body-font: 'Open Sans', sans-serif;
 }
 
 * {
@@ -86,6 +84,7 @@ header {
     text-decoration: none;
     font-weight: 600;
     border-top: 1px solid rgba(255, 255, 255, 0.12);
+    white-space: nowrap;
 }
 
 #primary-nav a:hover,
@@ -150,6 +149,8 @@ footer a:focus-visible {
         display: flex;
         justify-content: space-between;
         align-items: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
         padding: 0 2rem;
     }
 

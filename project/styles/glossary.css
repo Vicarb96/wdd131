@@ -17,13 +17,16 @@
     background-color: var(--surface-color);
     color: var(--primary-color);
     border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 0.9rem;
     font-weight: 600;
     cursor: pointer;
     min-height: 44px;
 }
 
 .filter-button:hover,
-.filter-button:focus-visible {
+.filter-button:focus-visible,
+.filger-button.active {
     background-color: var(--primary-color);
     color: var(--surface-color);
 }
